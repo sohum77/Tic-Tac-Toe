@@ -1,0 +1,29 @@
+==========================================
+🎮 Tic Tac Toe — Requirements
+==========================================
+
+To run this project locally, you will need:
+
+1.  **Software / Environment**
+   - A modern web browser (Google Chrome, Microsoft Edge, or Firefox)
+   - Visual Studio Code with **Live Server** extension (recommended)
+   - No backend or additional tools required (pure front-end project)
+
+2.  **Files Required (must be in the same folder)**
+   - index.html
+   - style.css
+   - script.js
+   - excited.gif
+   - music.mp3
+   - ting.mp3
+   - gameover.mp3
+
+3.  **Browser Notes**
+   - Browsers may block background audio autoplay; click anywhere to start music.
+   - Keep file names exactly as listed (case-sensitive).
+   - Works fully offline after the first load.
+
+------------------------------------------
+💡 Tip:
+------------------------------------------
+You can open the project by right-clicking `index.html` → **“Open with Live Server.”**

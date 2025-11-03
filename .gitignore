@@ -1,0 +1,37 @@
+# ==========================================
+# 🎮 Tic Tac Toe Project - Git Ignore Rules
+# ==========================================
+
+# 🧩 Node / npm dependencies (in case you add JS build tools later)
+node_modules/
+
+# 🧠 Python or backend virtual environments (future-safe)
+env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# 💾 Editor and IDE settings
+.vscode/
+.idea/
+*.code-workspace
+
+# 🖥️ System-generated or temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+
+# ⚙️ Build or cache folders (for any future bundling)
+dist/
+build/
+.cache/
+
+# 🧰 Design or backup files (optional, not game assets)
+*.psd
+*.xcf
+*.zip
+*.rar
+*.7z
